@@ -12,12 +12,12 @@ h2 {
     font-family : Tahoma, sans-serif;
 }
 
-.schedule > li {
+.schedule li {
     color : #1b4f72;
     font-weight : 700;
 }
 
-.schedule > li > ul {
+.schedule li ul {
     color : #3d3d3d;
     font-weight : 400;
 }
